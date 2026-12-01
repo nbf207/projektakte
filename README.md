@@ -10,9 +10,9 @@ Projektakte is a self-hosted project logbook for vehicles, home projects, repair
 
 ## Trailer
 
-[![Watch the Projektakte Trailer (2:45)](docs/screenshots/trailer-preview.png)](https://github.com/nbf207/projektakte/releases/download/v1.1.0/projektakte-trailer.mp4)
+https://github.com/user-attachments/assets/88d29568-0bc5-4f38-b444-4a54e8f6b2a4
 
-*[Watch / download the full 1080p trailer (MP4, 2:45)](https://github.com/nbf207/projektakte/releases/download/v1.1.0/projektakte-trailer.mp4)*
+*[Download full 1080p version (MP4, 68 MB)](https://github.com/nbf207/projektakte/releases/download/v1.1.0/projektakte-trailer.mp4)*
 
 ---
 
