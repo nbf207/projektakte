@@ -8,6 +8,14 @@ Projektakte is a self-hosted project logbook for vehicles, home projects, repair
 
 ---
 
+## Trailer
+
+[![Watch the Projektakte Trailer (2:45)](docs/screenshots/trailer-preview.png)](https://github.com/nbf207/projektakte/releases/download/v1.1.0/projektakte-trailer.mp4)
+
+*[Watch / download the full 1080p trailer (MP4, 2:45)](https://github.com/nbf207/projektakte/releases/download/v1.1.0/projektakte-trailer.mp4)*
+
+---
+
 ## Key Features
 
 - **Mobile Capture-First:** On smartphones, the quick-capture box (text, microphone recording, camera photo, file upload, optional project auto-detection) opens immediately in the first viewport without scrolling; navigation stays tucked into the top bar until needed.
